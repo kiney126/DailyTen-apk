@@ -36,7 +36,7 @@ jobs:
 
       - name: Apply App Logo to Android Launcher Icons
         run: |
-          python3 -m pip install --quiet pillow
+          python3 -m pip install --break-system-packages --quiet pillow
           python3 - << 'PY'
           import os, shutil
           from PIL import Image, ImageDraw
