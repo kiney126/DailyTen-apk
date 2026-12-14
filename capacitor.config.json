@@ -1,0 +1,8 @@
+{
+  "appId": "com.dailyten.english",
+  "appName": "DailyTen 每日十詞",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
